@@ -131,7 +131,7 @@ export function ChatPanel({
     <div className="h-full flex flex-col relative">
       {/* Header */}
       <div className="flex items-center justify-between p-4 border-b bg-white">
-        <h2 className="text-lg font-semibold text-gray-900">RAGViz</h2>
+        <h2 className="text-lg font-semibold text-gray-900">VisualizerAI</h2>
         <div className="flex items-center space-x-2">
           {/* Documents Button with Badge */}
           <button

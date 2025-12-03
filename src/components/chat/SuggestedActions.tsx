@@ -57,8 +57,8 @@ const suggestedActions: SuggestedAction[] = [
   // General help actions
   {
     id: 'how-to-use',
-    text: 'How to use RAGViz',
-    query: 'How can I use RAGViz to analyze my documents and visualize knowledge graphs?',
+    text: 'How to use VisualizerAI',
+    query: 'How can I use VisualizerAI to analyze my documents and visualize knowledge graphs?',
     icon: QuestionMarkCircleIcon,
     category: 'general'
   },
