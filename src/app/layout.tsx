@@ -10,8 +10,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "RAG Visualization Platform",
-  description: "Graph RAG visualization and parameter tuning platform",
+  title: "VisualizerAI - AI Knowledge Graph Platform",
+  description: "Intelligent knowledge graph visualization and AI parameter tuning platform",
 };
 
 export default function RootLayout({
@@ -21,7 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} font-sans antialiased bg-gray-50`} suppressHydrationWarning={true}>
+      <body className={`${inter.variable} font-sans antialiased bg-gradient-to-br from-background via-background to-surface`} suppressHydrationWarning={true}>
         <Providers>
           {children}
           <Toaster position="top-right" />

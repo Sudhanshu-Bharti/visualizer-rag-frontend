@@ -167,7 +167,7 @@ export function ChatPanel({
               <p className="text-xs">
                 {hasDocuments
                   ? 'Ask questions about your uploaded documents'
-                  : 'Upload documents to enable RAG features'
+                  : 'Upload documents to enable AI knowledge features'
                 }
               </p>
             </div>

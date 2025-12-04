@@ -102,102 +102,102 @@
 :root {
   --radius: 0.75rem;
 
-  /* Neural Graph Theme - Light Mode */
-  --background: oklch(0.98 0.01 240);
-  --foreground: oklch(0.12 0.02 240);
+  /* VisualizerAI Theme - Light Mode */
+  --background: oklch(0.99 0.005 200);
+  --foreground: oklch(0.09 0.02 220);
 
-  /* Surface layers */
+  /* Surface layers with modern gradient feel */
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.12 0.02 240);
-  --surface: oklch(0.96 0.01 240);
-  --surface-hover: oklch(0.94 0.01 240);
+  --card-foreground: oklch(0.09 0.02 220);
+  --surface: oklch(0.97 0.008 210);
+  --surface-hover: oklch(0.95 0.012 210);
 
   /* Popover */
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.12 0.02 240);
+  --popover-foreground: oklch(0.09 0.02 220);
 
-  /* Primary - Deep Electric Blue */
-  --primary: oklch(0.35 0.25 240);
-  --primary-hover: oklch(0.45 0.25 240);
-  --primary-foreground: oklch(0.98 0.01 240);
+  /* Primary - Modern Indigo/Purple gradient */
+  --primary: oklch(0.42 0.22 265);
+  --primary-hover: oklch(0.52 0.22 265);
+  --primary-foreground: oklch(0.99 0.005 200);
 
-  /* Secondary - Subtle surface */
-  --secondary: oklch(0.94 0.01 240);
-  --secondary-foreground: oklch(0.12 0.02 240);
+  /* Secondary - Refined surface */
+  --secondary: oklch(0.96 0.008 210);
+  --secondary-foreground: oklch(0.09 0.02 220);
 
   /* Muted */
-  --muted: oklch(0.94 0.01 240);
-  --muted-foreground: oklch(0.45 0.05 240);
+  --muted: oklch(0.96 0.008 210);
+  --muted-foreground: oklch(0.42 0.04 220);
 
-  /* Accent - Neural Purple */
-  --accent: oklch(0.55 0.22 280);
-  --accent-hover: oklch(0.65 0.22 280);
-  --accent-foreground: oklch(0.98 0.01 240);
+  /* Accent - Modern Teal/Cyan */
+  --accent: oklch(0.58 0.18 180);
+  --accent-hover: oklch(0.68 0.18 180);
+  --accent-foreground: oklch(0.99 0.005 200);
 
-  /* Semantic colors */
-  --destructive: oklch(0.65 0.25 15);
-  --success: oklch(0.65 0.18 150);
-  --warning: oklch(0.75 0.15 60);
+  /* Semantic colors - Modern vibrant */
+  --destructive: oklch(0.68 0.24 12);
+  --success: oklch(0.64 0.16 145);
+  --warning: oklch(0.72 0.16 65);
 
-  /* Borders and inputs */
-  --border: oklch(0.88 0.02 240);
-  --input: oklch(0.92 0.01 240);
-  --ring: oklch(0.35 0.25 240);
+  /* Borders and inputs - Modern subtle */
+  --border: oklch(0.89 0.01 220);
+  --input: oklch(0.98 0.005 220);
+  --ring: oklch(0.42 0.22 265);
 
-  /* Chart colors - Neural themed */
-  --chart-1: oklch(0.55 0.22 280);
-  --chart-2: oklch(0.65 0.20 200);
-  --chart-3: oklch(0.45 0.25 240);
-  --chart-4: oklch(0.70 0.18 320);
-  --chart-5: oklch(0.60 0.20 160);
+  /* Chart colors - Modern data visualization palette */
+  --chart-1: oklch(0.58 0.18 180);
+  --chart-2: oklch(0.65 0.20 220);
+  --chart-3: oklch(0.42 0.22 265);
+  --chart-4: oklch(0.72 0.16 300);
+  --chart-5: oklch(0.60 0.18 140);
 
-  /* Sidebar */
-  --sidebar: oklch(0.96 0.01 240);
-  --sidebar-foreground: oklch(0.12 0.02 240);
-  --sidebar-primary: oklch(0.35 0.25 240);
-  --sidebar-primary-foreground: oklch(0.98 0.01 240);
-  --sidebar-accent: oklch(0.94 0.01 240);
-  --sidebar-accent-foreground: oklch(0.12 0.02 240);
-  --sidebar-border: oklch(0.88 0.02 240);
-  --sidebar-ring: oklch(0.35 0.25 240);
+  /* Sidebar - Modern dark sidebar */
+  --sidebar: oklch(0.11 0.02 220);
+  --sidebar-foreground: oklch(0.85 0.01 220);
+  --sidebar-primary: oklch(0.42 0.22 265);
+  --sidebar-primary-foreground: oklch(0.99 0.005 200);
+  --sidebar-accent: oklch(0.16 0.02 220);
+  --sidebar-accent-foreground: oklch(0.85 0.01 220);
+  --sidebar-border: oklch(0.20 0.02 220);
+  --sidebar-ring: oklch(0.42 0.22 265);
 
-  /* Text hierarchy */
-  --text-primary: oklch(0.12 0.02 240);
-  --text-secondary: oklch(0.35 0.05 240);
-  --text-tertiary: oklch(0.55 0.05 240);
+  /* Text hierarchy - Modern contrast */
+  --text-primary: oklch(0.09 0.02 220);
+  --text-secondary: oklch(0.32 0.04 220);
+  --text-tertiary: oklch(0.52 0.04 220);
 }
 
 .dark {
-  /* Neural Graph Theme - Dark Mode */
-  --background: oklch(0.08 0.01 240);
-  --foreground: oklch(0.95 0.02 240);
+  /* VisualizerAI Theme - Dark Mode */
+  --background: oklch(0.06 0.01 220);
+  --foreground: oklch(0.96 0.005 220);
 
-  /* Surface layers - elevated with subtle blue tint */
-  --card: oklch(0.12 0.02 240);
-  --card-foreground: oklch(0.95 0.02 240);
-  --surface: oklch(0.12 0.02 240);
-  --surface-hover: oklch(0.15 0.02 240);
+  /* Surface layers - Modern elevated surfaces */
+  --card: oklch(0.10 0.015 220);
+  --card-foreground: oklch(0.96 0.005 220);
+  --surface: oklch(0.10 0.015 220);
+  --surface-hover: oklch(0.13 0.015 220);
 
   /* Popover */
-  --popover: oklch(0.12 0.02 240);
-  --popover-foreground: oklch(0.95 0.02 240);
+  --popover: oklch(0.10 0.015 220);
+  --popover-foreground: oklch(0.96 0.005 220);
 
-  /* Primary - Brighter blue for dark mode */
-  --primary: oklch(0.65 0.25 240);
-  --primary-hover: oklch(0.75 0.25 240);
-  --primary-foreground: oklch(0.08 0.01 240);
+  /* Primary - Vibrant indigo/purple for dark mode */
+  --primary: oklch(0.65 0.22 265);
+  --primary-hover: oklch(0.75 0.22 265);
+  --primary-foreground: oklch(0.06 0.01 220);
 
   /* Secondary */
-  --secondary: oklch(0.18 0.02 240);
-  --secondary-foreground: oklch(0.95 0.02 240);
+  --secondary: oklch(0.15 0.015 220);
+  --secondary-foreground: oklch(0.96 0.005 220);
 
   /* Muted */
-  --muted: oklch(0.18 0.02 240);
-  --muted-foreground: oklch(0.65 0.05 240);
+  --muted: oklch(0.15 0.015 220);
+  --muted-foreground: oklch(0.65 0.04 220);
 
-  /* Accent - Neural Purple for dark mode */
-  --accent: oklch(0.70 0.22 280);
-  --accent-hover: oklch(0.80 0.22 280);
+  /* Accent - Bright teal/cyan for dark mode */
+  --accent: oklch(0.72 0.18 180);
+  --accent-hover: oklch(0.82 0.18 180);
   --accent-foreground: oklch(0.08 0.01 240);
 
   /* Semantic colors - adjusted for dark mode */

@@ -58,16 +58,16 @@ export default function DashboardLayout({
                 <div className="absolute top-0 left-full flex w-16 justify-center pt-5 duration-300 ease-in-out data-closed:opacity-0">
                   <button type="button" onClick={() => setSidebarOpen(false)} className="-m-2.5 p-2.5">
                     <span className="sr-only">Close sidebar</span>
-                    <XMarkIcon aria-hidden="true" className="size-6 text-white" />
+                    <XMarkIcon aria-hidden="true" className="size-6 text-sidebar-foreground" />
                   </button>
                 </div>
               </TransitionChild>
 
-              <div className="flex grow flex-col gap-y-5 overflow-y-auto bg-gray-900 px-6 pb-2 ring-1 ring-white/10">
+              <div className="flex grow flex-col gap-y-5 overflow-y-auto bg-sidebar px-6 pb-2 ring-1 ring-sidebar-border/20">
                 <div className="flex h-16 shrink-0 items-center">
                   <div className="flex items-center space-x-2">
-                    <ShareIcon className="h-8 w-8 text-indigo-500" />
-                    <span className="text-white font-semibold text-lg">RAG Viz</span>
+                    <ShareIcon className="h-8 w-8 text-primary" />
+                    <span className="text-sidebar-foreground font-semibold text-lg">VisualizerAI</span>
                   </div>
                 </div>
                 <nav className="flex flex-1 flex-col">
@@ -78,9 +78,9 @@ export default function DashboardLayout({
                           onClick={() => onTabChange(item.id)}
                           className={classNames(
                             item.current
-                              ? 'bg-gray-800 text-white'
-                              : 'text-gray-400 hover:bg-gray-800 hover:text-white',
-                            'group flex gap-x-3 rounded-md p-2 text-sm/6 font-semibold w-full text-left',
+                              ? 'bg-sidebar-primary text-sidebar-primary-foreground shadow-sm'
+                              : 'text-sidebar-foreground/70 hover:bg-sidebar-accent hover:text-sidebar-foreground',
+                            'group flex gap-x-3 rounded-lg p-2.5 text-sm font-medium w-full text-left transition-all duration-200',
                           )}
                         >
                           <item.icon aria-hidden="true" className="size-6 shrink-0" />
@@ -96,9 +96,9 @@ export default function DashboardLayout({
         </Dialog>
 
         {/* Static sidebar for desktop */}
-        <div className="hidden lg:fixed lg:inset-y-0 lg:left-0 lg:z-50 lg:block lg:w-20 lg:overflow-y-auto lg:bg-gray-900 lg:pb-4">
+        <div className="hidden lg:fixed lg:inset-y-0 lg:left-0 lg:z-50 lg:block lg:w-20 lg:overflow-y-auto lg:bg-sidebar lg:pb-4">
           <div className="flex h-16 shrink-0 items-center justify-center">
-            <ShareIcon className="h-8 w-8 text-indigo-500" />
+            <ShareIcon className="h-8 w-8 text-primary" />
           </div>
           <nav className="mt-8">
             <ul role="list" className="flex flex-col items-center space-y-1">
@@ -107,8 +107,8 @@ export default function DashboardLayout({
                   <button
                     onClick={() => onTabChange(item.id)}
                     className={classNames(
-                      item.current ? 'bg-gray-800 text-white' : 'text-gray-400 hover:bg-gray-800 hover:text-white',
-                      'group flex gap-x-3 rounded-md p-3 text-sm/6 font-semibold',
+                      item.current ? 'bg-sidebar-primary text-sidebar-primary-foreground shadow-sm' : 'text-sidebar-foreground/70 hover:bg-sidebar-accent hover:text-sidebar-foreground',
+                      'group flex gap-x-3 rounded-lg p-3 text-sm font-medium transition-all duration-200',
                     )}
                     title={item.name}
                   >
@@ -121,15 +121,15 @@ export default function DashboardLayout({
           </nav>
         </div>
 
-        <div className="sticky top-0 z-40 flex items-center gap-x-6 bg-white border-b border-gray-200 px-4 py-4 shadow-sm sm:px-6 lg:hidden">
-          <button type="button" onClick={() => setSidebarOpen(true)} className="-m-2.5 p-2.5 text-gray-700 lg:hidden">
+        <div className="sticky top-0 z-40 flex items-center gap-x-6 bg-card border-b border-border px-4 py-4 shadow-sm sm:px-6 lg:hidden">
+          <button type="button" onClick={() => setSidebarOpen(true)} className="-m-2.5 p-2.5 text-foreground lg:hidden">
             <span className="sr-only">Open sidebar</span>
             <Bars3Icon aria-hidden="true" className="size-6" />
           </button>
-          <div className="flex-1 text-sm/6 font-semibold text-gray-900">
+          <div className="flex-1 text-sm/6 font-semibold text-foreground">
             {updatedNavigation.find(item => item.current)?.name || 'Dashboard'}
           </div>
-          <QuestionMarkCircleIcon className="size-6 text-gray-400" />
+          <QuestionMarkCircleIcon className="size-6 text-muted-foreground" />
         </div>
 
         <main className="lg:pl-20 h-screen">
@@ -144,7 +144,7 @@ export default function DashboardLayout({
           <aside className={`fixed inset-y-0 left-20 hidden xl:block transition-all duration-300 ${
             isSidePanelCollapsed
               ? 'w-0 overflow-hidden'
-              : 'w-96 overflow-y-auto border-r border-gray-200 bg-white px-4 py-6 sm:px-6 lg:px-8'
+              : 'w-96 overflow-y-auto border-r border-border bg-card px-4 py-6 sm:px-6 lg:px-8'
           }`}>
             {!isSidePanelCollapsed && sidePanel}
           </aside>

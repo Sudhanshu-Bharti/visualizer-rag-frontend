@@ -132,7 +132,7 @@ export function SuggestedActions({
           <div className="flex items-start space-x-2">
             <DocumentTextIcon className="h-5 w-5 text-blue-600 dark:text-blue-400 mt-0.5 flex-shrink-0" />
             <div className="text-sm text-blue-800 dark:text-blue-200">
-              <strong>Tip:</strong> Upload documents first to unlock more powerful RAG features like entity analysis and document search.
+              <strong>Tip:</strong> Upload documents first to unlock more powerful AI features like entity analysis and knowledge graph exploration.
             </div>
           </div>
         </div>

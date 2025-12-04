@@ -37,21 +37,22 @@ function FloatingButton({ isDragging = false, isOverlay = false, onClick }: Floa
     <button
       onClick={onClick}
       className={`
-        flex items-center gap-2 px-4 py-2
-        bg-white/90 hover:bg-white
-        text-gray-800 
-        rounded-lg 
+        flex items-center gap-2 px-4 py-2.5
+        bg-card/95 hover:bg-card
+        text-card-foreground 
+        rounded-xl 
         shadow-lg hover:shadow-xl 
-        border border-gray-200
+        border border-border/60
         backdrop-blur-sm
         transition-all duration-200 ease-out
         hover:scale-[1.02] active:scale-95
-        ${isDragging ? 'cursor-grabbing scale-[1.02] opacity-90' : 'cursor-grab hover:cursor-pointer'}
+        hover:border-primary/30
+        ${isDragging ? 'cursor-grabbing scale-[1.02] opacity-90 border-primary/50' : 'cursor-grab hover:cursor-pointer'}
         ${isOverlay ? 'z-50' : ''}
       `}
       title="Drag to move, click to open parameters"
     >
-      <Cog6ToothIcon className="h-4 w-4 text-gray-600" />
+      <Cog6ToothIcon className="h-4 w-4 text-primary" />
       <span className="text-sm font-medium">Parameters</span>
     </button>
   );
@@ -127,10 +128,10 @@ export function DraggableFloatingButton({
             <SheetHeader>
               <SheetTitle className="flex items-center gap-2">
                 <Cog6ToothIcon className="h-5 w-5 text-primary" />
-                RAG Parameters
+                AI Parameters
               </SheetTitle>
               <SheetDescription>
-                Adjust the parameters to fine-tune your RAG queries and responses.
+                Adjust the parameters to fine-tune your AI queries and knowledge retrieval.
               </SheetDescription>
             </SheetHeader>
             <div className="mt-6">

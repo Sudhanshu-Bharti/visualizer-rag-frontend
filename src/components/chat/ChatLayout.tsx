@@ -21,14 +21,14 @@ export function ChatLayout({
       {/* Main Chat Area - Full Width */}
       <div className="flex-1 flex flex-col min-w-0">
         {/* Simple Header */}
-        <div className="flex items-center justify-between p-4 border-b border-gray-200 bg-white">
+        <div className="flex items-center justify-between p-4 border-b border-border bg-card/50 backdrop-blur-sm">
           <div className="flex items-center space-x-3">
             <div>
-              <h1 className="text-lg font-semibold text-gray-900">
-                RAG Chat
+              <h1 className="text-lg font-semibold text-foreground">
+                AI Assistant
               </h1>
-              <p className="text-sm text-gray-500">
-                Ask questions about your documents
+              <p className="text-sm text-muted-foreground">
+                Ask questions and explore your knowledge graph
               </p>
             </div>
           </div>

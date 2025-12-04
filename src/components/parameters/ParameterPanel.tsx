@@ -21,7 +21,7 @@ export function ParameterPanel({ parameters, onParametersChange }: ParameterPane
       <div className="p-4 border-b">
         <h2 className="text-lg font-semibold text-gray-900">Parameters</h2>
         <p className="text-sm text-gray-500 mt-1">
-          Adjust RAG and generation settings
+          Adjust AI and knowledge retrieval settings
         </p>
       </div>
 
